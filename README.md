@@ -1,5 +1,4 @@
-<h1 align="center">🩷 Kisser Desktop Companion</h1>
-<p align="center"><strong>Ты печатаешь. Он тоже. Лапками.</strong></p>
+<h1 align="center">Kisser Desktop Companion</h1>
 <p align="center">Windows 10 / 11　·　Работает офлайн　·　Интерфейс на русском</p>
 
 ![Kisser Desktop Companion — анимация](docs/Kisser.gif)
